@@ -1,0 +1,542 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  background-color: #c9c4e9;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  width: 100%;
+  color: #1f2937;
+}
+
+/* Header */
+header {
+  background-color: #1f6f43;
+  color: #ffffff;
+  padding: 20px;
+  border: 2px solid #141414;
+  border-radius: 12px;
+  margin: 10px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+  width: 75px;
+  height: 75px;
+  border: 2px solid #141414;
+  border-radius: 50%;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 2px;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.logo:hover {
+  box-shadow: 0 0 15px 6px #ec731e;
+  transform: rotate(360deg);
+}
+
+/* Navegación */
+nav {
+  background-color: #7c2d12;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 10px 30px 10px;
+  padding: 16px 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  gap: 14px;
+  list-style: none;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: #fde68a;
+}
+
+/* Títulos y clases de color */
+h1 {
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  color: #ccdd44;
+  background-color: #001f25;
+  padding: 16px 28px;
+  border-radius: 8px;
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: none;
+  transition: all 0.4s ease-in-out;
+}
+
+h1:hover {
+  color: #b91c1c;
+  background-color: #fef08a;
+}
+
+h2 {
+  color: #2c7a32;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+h3 {
+  color: #166534;
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+p {
+  color: #7c4a12;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+ol,
+ul {
+  color: #374151;
+  width: 100%;
+  text-align: left;
+  padding-left: 22px;
+  margin-bottom: 12px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+.verde {
+  color: #15803d;
+  background-color: #fef08a;
+  padding: 4px 10px;
+  border-radius: 6px;
+  text-decoration: underline;
+  font-family: "Henny Penny", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  display: inline-block;
+}
+
+.azul {
+  color: #0f766e;
+  font-weight: bold;
+}
+
+/* Botones */
+.controles-accesibilidad {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.btn-solid.theme-primary {
+  display: inline-block;
+  background-color: #1f6f43;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 8px;
+  margin-top: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-solid.theme-primary:hover {
+  background-color: #155331;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.btn-modo-tacos {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-modo-tacos:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.btn-secundario-tacos {
+  background-color: #0f766e;
+  color: #ffffff;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 0.88rem;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.2s ease;
+}
+
+.btn-secundario-tacos:hover {
+  background-color: #115e59;
+  color: #ffffff;
+}
+
+/* Layout principal en dos columnas */
+main {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px;
+  align-items: flex-start;
+}
+
+.seccion-principal {
+  display: flex;
+  flex-direction: column;
+  flex: 7;
+  min-width: 0;
+  gap: 18px;
+  background-color: #fffdf7;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e5dec9;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.origen-receta,
+.ingredientes,
+.preparacion,
+.ejemplo-final,
+.relacionados,
+.caja-contacto {
+  background-color: #ffffff;
+  min-height: 120px;
+  padding: 18px;
+  border-radius: 10px;
+  border: 1px solid #f0ebe1;
+}
+
+.contenedor-fotos {
+  display: flex;
+  gap: 15px;
+  width: 100%;
+}
+
+.foto {
+  flex: 1;
+  min-width: 0;
+  min-height: 80px;
+  padding: 8px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #f0ebe1;
+}
+
+.foto img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.barra-lateral {
+  display: flex;
+  flex-direction: column;
+  flex: 3;
+  min-width: 0;
+  gap: 15px;
+  padding: 15px;
+  background-color: #fffdf7;
+  border-radius: 12px;
+  border: 1px solid #e5dec9;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.videos {
+  min-height: 100px;
+  padding: 8px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #f0ebe1;
+}
+
+.videos iframe {
+  width: 100%;
+  height: 210px;
+  border-radius: 8px;
+}
+
+/* Tarjetas */
+.tarjetas {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 15px;
+  background-color: #fffdf7;
+  border-radius: 12px;
+  border: 1px solid #e5dec9;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.card {
+  margin: 6px 0;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.card-img-top {
+  height: 170px;
+  object-fit: cover;
+}
+
+img, video, iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Footer y redes sociales */
+footer {
+  background-color: #ffffff;
+  color: #111827;
+  padding: 20px;
+  border: 2px solid #141414;
+  border-radius: 12px;
+  margin: 20px 10px 10px 10px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.caja-footer {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 14px;
+  text-align: center;
+  background-color: #f9fafb;
+}
+
+.redes-sociales {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background-color: #e5e7eb;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.icono {
+  width: 38px;
+  height: 38px;
+  background-color: #e59800;
+  color: #ffffff;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.icono:hover {
+  background-color: #c78100;
+  transform: translateY(-2px);
+}
+
+/* Página de contacto */
+.contenedor-contacto {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 15px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.iconos-contacto-img {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.iconos-contacto-img a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  background-color: #f9fafb;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.iconos-contacto-img a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Tamaño de letra accesible */
+body.texto-grande {
+  font-size: 19px;
+}
+
+/* Modo inclusivo aplicado a toda la página */
+body.modo-inclusivo,
+body.modo-inclusivo main,
+body.modo-inclusivo section,
+body.modo-inclusivo aside,
+body.modo-inclusivo article,
+body.modo-inclusivo footer {
+  background-color: #121212;
+  color: #f3f4f6;
+  border-color: #374151;
+}
+
+body.modo-inclusivo header,
+body.modo-inclusivo nav {
+  background-color: #1c1917;
+  color: #fef3c7;
+  border-color: #44403c;
+}
+
+body.modo-inclusivo .seccion-principal,
+body.modo-inclusivo .barra-lateral,
+body.modo-inclusivo .tarjetas,
+body.modo-inclusivo .origen-receta,
+body.modo-inclusivo .ingredientes,
+body.modo-inclusivo .preparacion,
+body.modo-inclusivo .ejemplo-final,
+body.modo-inclusivo .foto,
+body.modo-inclusivo .relacionados,
+body.modo-inclusivo .videos,
+body.modo-inclusivo .card,
+body.modo-inclusivo .card-body,
+body.modo-inclusivo .caja-footer,
+body.modo-inclusivo .redes-sociales,
+body.modo-inclusivo .caja-contacto,
+body.modo-inclusivo .iconos-contacto-img a {
+  background-color: #1e1e1e;
+  color: #f3f4f6;
+  border-color: #3f3f46;
+}
+
+body.modo-inclusivo h1,
+body.modo-inclusivo h2,
+body.modo-inclusivo h3,
+body.modo-inclusivo h4,
+body.modo-inclusivo .card-title {
+  color: #ff85c0;
+}
+
+body.modo-inclusivo p,
+body.modo-inclusivo li,
+body.modo-inclusivo ol,
+body.modo-inclusivo ul,
+body.modo-inclusivo .card-text,
+body.modo-inclusivo strong,
+body.modo-inclusivo label {
+  color: #e5e7eb;
+}
+
+body.modo-inclusivo input,
+body.modo-inclusivo textarea {
+  background-color: #262626;
+  color: #f3f4f6;
+  border-color: #52525b;
+}
+
+body.modo-inclusivo a {
+  color: #93c5fd;
+}
+
+body.modo-inclusivo .btn-solid.theme-primary {
+  background-color: #be185d;
+  color: #ffffff;
+}
+
+body.modo-inclusivo .btn-solid.theme-primary:hover {
+  background-color: #9d174d;
+}
+
+body.modo-inclusivo .btn-modo-tacos {
+  background-color: #ec4899;
+  color: #ffffff;
+}
+
+body.modo-inclusivo .btn-modo-tacos:hover {
+  background-color: #db2777;
+}
+
+body.modo-inclusivo .icono {
+  background-color: #374151;
+  color: #ff85c0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  main,
+  .contenedor-fotos {
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 1.4rem;
+    padding: 12px 18px;
+  }
+}
